@@ -1,0 +1,21 @@
+{
+  "train_tiles": 1181,
+  "validation": {
+    "flood_iou": 0.703,
+    "precision": 0.846,
+    "recall": 0.806,
+    "flooded_vs_dry_auc": 0.985,
+    "dry_tiles_misread_pct": 1.1,
+    "flooded_tiles_missed_pct": 13.7,
+    "tiles": 185
+  },
+  "test_india_never_seen": {
+    "flood_iou": 0.451,
+    "precision": 0.664,
+    "recall": 0.585,
+    "flooded_vs_dry_auc": 0.956,
+    "dry_tiles_misread_pct": 1.9,
+    "flooded_tiles_missed_pct": 33.3,
+    "tiles": 245
+  }
+}

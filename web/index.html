@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verified Disaster Prediction and Automated Mitigation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><b>Verified Disaster Prediction</b><span>and Automated Mitigation System (100)</span></div>
+  <nav id="scenes" aria-label="Scenes"></nav>
+  <div class="tools">
+    <button id="view" aria-pressed="false">Figure 1 view</button>
+    <button id="pause" aria-pressed="false" title="Space">Pause</button>
+    <button id="all" class="go">Play all</button>
+  </div>
+</header>
+
+<main id="room">
+  <section class="basin" aria-label="River basin">
+    <svg id="map" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid slice"></svg>
+    <div class="clock"><b id="clock">0:00</b><span>hours into the scene</span></div>
+    <div id="caption" role="status"><b></b><span></span></div>
+    <div id="stamp"></div>
+  </section>
+
+  <aside>
+    <section class="risk" id="risk">
+      <h2>Risk score <i>127</i></h2>
+      <div class="big"><b id="score">–</b><span id="verdict">waiting for data</span></div>
+      <div class="scale"><i id="fill"></i><u id="t70"><em>70 funds</em></u><u id="t85"><em>85 evacuate</em></u></div>
+      <p id="alone">Sensor alone would say <b>–</b></p>
+    </section>
+    <section class="gauge">
+      <h2>River level <i>111</i><small>12-hour window, dashed line = bankfull</small></h2>
+      <canvas id="chart"></canvas>
+    </section>
+    <section class="sat">
+      <h2>Satellite radar <i>113</i></h2>
+      <div class="satrow">
+        <div class="frame"><img id="tile" alt="Radar image with the flood map drawn over it" hidden></div>
+        <dl>
+          <dt>Flood water found by the CNN</dt><dd id="wet">–</dd>
+          <dt>Image age</dt><dd id="age">–</dd>
+          <dd class="key"><i class="k1"></i>new flood water</dd><dd class="key"><i class="k2"></i>permanent water</dd>
+        </dl>
+      </div>
+    </section>
+  </aside>
+
+  <footer>
+    <section class="stage" id="s110"><h2><i>110</i>Acquire and sign</h2><p id="o110">Idle</p><code id="h110"></code></section>
+    <section class="stage" id="s120"><h2><i>120</i>Predict in the enclave</h2><p id="o120">Idle</p><code id="h120"></code></section>
+    <section class="stage wide" id="s130"><h2><i>130</i>Agree and record</h2><div id="nodes"></div><div id="chain"></div></section>
+    <section class="stage" id="s140"><h2><i>140</i>Respond</h2><ul id="acts"></ul></section>
+  </footer>
+</main>
+
+<main id="paper" hidden>
+  <svg id="fig" viewBox="0 0 1400 760"></svg>
+  <div id="papercap"></div>
+</main>
+
+<main id="results" hidden></main>
+<div class="sim">Simulated: river gauge, enclave hardware, SMS, bank and spillway. Real: signatures, AI models, consensus, ledger, radar images.</div>
+<script src="app.js"></script>
+</body>
+</html>

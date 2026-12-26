@@ -1,0 +1,407 @@
+{
+  "note": "rivers, faults and pairing simulated; images real. Averages over 3 seeds. critical = the gauge already reads above bankfull",
+  "validation": {
+    "sensor_only": {
+      "all": {
+        "auc": 0.854,
+        "false_alarm_pct": 4.048,
+        "floods_caught_pct": 57.366,
+        "false_alarm_pct_at_75_caught": 17.606,
+        "false_evacuation_pct": 1.364,
+        "floods": 6340.0,
+        "no_flood": 13660.0,
+        "auc_by_seed": [
+          0.855,
+          0.852,
+          0.856
+        ]
+      },
+      "critical_all_ages": {
+        "auc": 0.887,
+        "false_alarm_pct": 8.608,
+        "floods_caught_pct": 71.349,
+        "false_alarm_pct_at_75_caught": 10.052,
+        "false_evacuation_pct": 3.161,
+        "floods": 4207.0,
+        "no_flood": 4039.0,
+        "auc_by_seed": [
+          0.889,
+          0.887,
+          0.887
+        ]
+      },
+      "critical_0_3h": {
+        "auc": 0.878,
+        "false_alarm_pct": 9.202,
+        "floods_caught_pct": 71.645,
+        "false_alarm_pct_at_75_caught": 10.746,
+        "false_evacuation_pct": 2.982,
+        "floods": 1540.0,
+        "no_flood": 1554.0,
+        "auc_by_seed": [
+          0.878,
+          0.877,
+          0.877
+        ]
+      },
+      "critical_3_6h": {
+        "auc": 0.888,
+        "false_alarm_pct": 8.748,
+        "floods_caught_pct": 71.651,
+        "false_alarm_pct_at_75_caught": 10.175,
+        "false_evacuation_pct": 3.407,
+        "floods": 836.0,
+        "no_flood": 724.0,
+        "auc_by_seed": [
+          0.889,
+          0.885,
+          0.891
+        ]
+      },
+      "critical_6_12h": {
+        "auc": 0.897,
+        "false_alarm_pct": 8.344,
+        "floods_caught_pct": 71.476,
+        "false_alarm_pct_at_75_caught": 9.454,
+        "false_evacuation_pct": 3.595,
+        "floods": 804.0,
+        "no_flood": 751.0,
+        "auc_by_seed": [
+          0.898,
+          0.9,
+          0.893
+        ]
+      },
+      "critical_12_72h": {
+        "auc": 0.894,
+        "false_alarm_pct": 7.789,
+        "floods_caught_pct": 70.562,
+        "false_alarm_pct_at_75_caught": 9.043,
+        "false_evacuation_pct": 2.937,
+        "floods": 1027.0,
+        "no_flood": 1010.0,
+        "auc_by_seed": [
+          0.898,
+          0.892,
+          0.892
+        ]
+      },
+      "whole_event": {
+        "auc": 0.896,
+        "floods_caught_pct": 96.867,
+        "false_alarm_pct": 54.733,
+        "false_evacuation_pct": 29.033,
+        "false_alarm_pct_at_75_caught": 12.267,
+        "floods": 1000.0,
+        "no_flood": 1000.0,
+        "auc_by_seed": [
+          0.902,
+          0.9,
+          0.885
+        ]
+      }
+    },
+    "fusion": {
+      "all": {
+        "auc": 0.874,
+        "false_alarm_pct": 4.158,
+        "floods_caught_pct": 61.262,
+        "false_alarm_pct_at_75_caught": 13.619,
+        "false_evacuation_pct": 1.367,
+        "floods": 6340.0,
+        "no_flood": 13660.0,
+        "auc_by_seed": [
+          0.875,
+          0.876,
+          0.872
+        ]
+      },
+      "critical_all_ages": {
+        "auc": 0.902,
+        "false_alarm_pct": 9.062,
+        "floods_caught_pct": 75.168,
+        "false_alarm_pct_at_75_caught": 8.987,
+        "false_evacuation_pct": 3.351,
+        "floods": 4207.0,
+        "no_flood": 4039.0,
+        "auc_by_seed": [
+          0.903,
+          0.902,
+          0.9
+        ]
+      },
+      "critical_0_3h": {
+        "auc": 0.919,
+        "false_alarm_pct": 9.331,
+        "floods_caught_pct": 80.909,
+        "false_alarm_pct_at_75_caught": 7.486,
+        "false_evacuation_pct": 3.325,
+        "floods": 1540.0,
+        "no_flood": 1554.0,
+        "auc_by_seed": [
+          0.918,
+          0.921,
+          0.918
+        ]
+      },
+      "critical_3_6h": {
+        "auc": 0.9,
+        "false_alarm_pct": 10.589,
+        "floods_caught_pct": 76.754,
+        "false_alarm_pct_at_75_caught": 10.083,
+        "false_evacuation_pct": 4.466,
+        "floods": 836.0,
+        "no_flood": 724.0,
+        "auc_by_seed": [
+          0.902,
+          0.897,
+          0.901
+        ]
+      },
+      "critical_6_12h": {
+        "auc": 0.887,
+        "false_alarm_pct": 8.655,
+        "floods_caught_pct": 69.486,
+        "false_alarm_pct_at_75_caught": 10.564,
+        "false_evacuation_pct": 3.684,
+        "floods": 804.0,
+        "no_flood": 751.0,
+        "auc_by_seed": [
+          0.893,
+          0.889,
+          0.88
+        ]
+      },
+      "critical_12_72h": {
+        "auc": 0.89,
+        "false_alarm_pct": 7.855,
+        "floods_caught_pct": 69.718,
+        "false_alarm_pct_at_75_caught": 9.472,
+        "false_evacuation_pct": 2.343,
+        "floods": 1027.0,
+        "no_flood": 1010.0,
+        "auc_by_seed": [
+          0.892,
+          0.888,
+          0.891
+        ]
+      },
+      "whole_event": {
+        "auc": 0.98,
+        "floods_caught_pct": 99.4,
+        "false_alarm_pct": 26.8,
+        "false_evacuation_pct": 6.533,
+        "false_alarm_pct_at_75_caught": 2.1,
+        "floods": 1000.0,
+        "no_flood": 1000.0,
+        "auc_by_seed": [
+          0.981,
+          0.988,
+          0.972
+        ]
+      }
+    }
+  },
+  "test_india": {
+    "sensor_only": {
+      "all": {
+        "auc": 0.85,
+        "false_alarm_pct": 4.328,
+        "floods_caught_pct": 58.323,
+        "false_alarm_pct_at_75_caught": 17.665,
+        "false_evacuation_pct": 1.515,
+        "floods": 6384.0,
+        "no_flood": 13616.0,
+        "auc_by_seed": [
+          0.851,
+          0.847,
+          0.853
+        ]
+      },
+      "critical_all_ages": {
+        "auc": 0.888,
+        "false_alarm_pct": 8.965,
+        "floods_caught_pct": 72.529,
+        "false_alarm_pct_at_75_caught": 9.851,
+        "false_evacuation_pct": 3.215,
+        "floods": 4253.0,
+        "no_flood": 4064.0,
+        "auc_by_seed": [
+          0.889,
+          0.886,
+          0.888
+        ]
+      },
+      "critical_0_3h": {
+        "auc": 0.893,
+        "false_alarm_pct": 8.835,
+        "floods_caught_pct": 73.117,
+        "false_alarm_pct_at_75_caught": 9.376,
+        "false_evacuation_pct": 3.155,
+        "floods": 1664.0,
+        "no_flood": 1479.0,
+        "auc_by_seed": [
+          0.893,
+          0.893,
+          0.892
+        ]
+      },
+      "critical_3_6h": {
+        "auc": 0.881,
+        "false_alarm_pct": 8.464,
+        "floods_caught_pct": 69.681,
+        "false_alarm_pct_at_75_caught": 10.122,
+        "false_evacuation_pct": 2.836,
+        "floods": 774.0,
+        "no_flood": 764.0,
+        "auc_by_seed": [
+          0.886,
+          0.876,
+          0.882
+        ]
+      },
+      "critical_6_12h": {
+        "auc": 0.875,
+        "false_alarm_pct": 9.467,
+        "floods_caught_pct": 71.022,
+        "false_alarm_pct_at_75_caught": 10.756,
+        "false_evacuation_pct": 3.156,
+        "floods": 773.0,
+        "no_flood": 750.0,
+        "auc_by_seed": [
+          0.877,
+          0.875,
+          0.872
+        ]
+      },
+      "critical_12_72h": {
+        "auc": 0.894,
+        "false_alarm_pct": 9.15,
+        "floods_caught_pct": 74.824,
+        "false_alarm_pct_at_75_caught": 9.244,
+        "false_evacuation_pct": 3.61,
+        "floods": 1042.0,
+        "no_flood": 1071.0,
+        "auc_by_seed": [
+          0.893,
+          0.891,
+          0.899
+        ]
+      },
+      "whole_event": {
+        "auc": 0.896,
+        "floods_caught_pct": 96.867,
+        "false_alarm_pct": 54.733,
+        "false_evacuation_pct": 29.033,
+        "false_alarm_pct_at_75_caught": 12.267,
+        "floods": 1000.0,
+        "no_flood": 1000.0,
+        "auc_by_seed": [
+          0.902,
+          0.9,
+          0.885
+        ]
+      }
+    },
+    "fusion": {
+      "all": {
+        "auc": 0.858,
+        "false_alarm_pct": 4.485,
+        "floods_caught_pct": 59.153,
+        "false_alarm_pct_at_75_caught": 16.672,
+        "false_evacuation_pct": 1.322,
+        "floods": 6384.0,
+        "no_flood": 13616.0,
+        "auc_by_seed": [
+          0.858,
+          0.856,
+          0.858
+        ]
+      },
+      "critical_all_ages": {
+        "auc": 0.892,
+        "false_alarm_pct": 9.211,
+        "floods_caught_pct": 73.431,
+        "false_alarm_pct_at_75_caught": 9.695,
+        "false_evacuation_pct": 2.92,
+        "floods": 4253.0,
+        "no_flood": 4064.0,
+        "auc_by_seed": [
+          0.893,
+          0.89,
+          0.893
+        ]
+      },
+      "critical_0_3h": {
+        "auc": 0.909,
+        "false_alarm_pct": 9.286,
+        "floods_caught_pct": 76.242,
+        "false_alarm_pct_at_75_caught": 8.88,
+        "false_evacuation_pct": 2.795,
+        "floods": 1664.0,
+        "no_flood": 1479.0,
+        "auc_by_seed": [
+          0.91,
+          0.907,
+          0.909
+        ]
+      },
+      "critical_3_6h": {
+        "auc": 0.892,
+        "false_alarm_pct": 9.075,
+        "floods_caught_pct": 72.954,
+        "false_alarm_pct_at_75_caught": 9.424,
+        "false_evacuation_pct": 3.229,
+        "floods": 774.0,
+        "no_flood": 764.0,
+        "auc_by_seed": [
+          0.897,
+          0.89,
+          0.89
+        ]
+      },
+      "critical_6_12h": {
+        "auc": 0.861,
+        "false_alarm_pct": 9.822,
+        "floods_caught_pct": 68.435,
+        "false_alarm_pct_at_75_caught": 14.089,
+        "false_evacuation_pct": 3.022,
+        "floods": 773.0,
+        "no_flood": 750.0,
+        "auc_by_seed": [
+          0.869,
+          0.855,
+          0.859
+        ]
+      },
+      "critical_12_72h": {
+        "auc": 0.888,
+        "false_alarm_pct": 8.777,
+        "floods_caught_pct": 73.001,
+        "false_alarm_pct_at_75_caught": 9.773,
+        "false_evacuation_pct": 2.801,
+        "floods": 1042.0,
+        "no_flood": 1071.0,
+        "auc_by_seed": [
+          0.883,
+          0.887,
+          0.895
+        ]
+      },
+      "whole_event": {
+        "auc": 0.961,
+        "floods_caught_pct": 97.433,
+        "false_alarm_pct": 28.367,
+        "false_evacuation_pct": 8.4,
+        "false_alarm_pct_at_75_caught": 3.333,
+        "floods": 1000.0,
+        "no_flood": 1000.0,
+        "auc_by_seed": [
+          0.964,
+          0.971,
+          0.949
+        ]
+      }
+    }
+  }
+}

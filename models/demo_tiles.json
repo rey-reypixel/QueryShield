@@ -1,0 +1,24 @@
+{
+  "source": "Sen1Floods11 v1.1, hand-labelled chips",
+  "tiles": {
+    "dry": {
+      "chip": "India_44475",
+      "row": 0,
+      "col": 0,
+      "files": {
+        "S1Hand": "8f37aec1f4c623f6e7ba2c5a6f5340016aad1edb07b4a33a3dfaa66fb7588a08",
+        "JRCWaterHand": "72869f92f67dbb050b0bbda60a58bcd2b067c31ca442df4d9ae31275f666c234"
+      }
+    },
+    "wet": {
+      "chip": "India_900498",
+      "row": 0,
+      "col": 0,
+      "files": {
+        "S1Hand": "83bc6bca280cb51264028515c944928ea2201386bee411d8bb5cabbcb51cc4a6",
+        "JRCWaterHand": "c54b152e410d2ad8f4f5317d2e81da4d2764071333a9e4dec3380fdb40ef5a6f"
+      }
+    }
+  },
+  "note": "Picked by hand from the India test tiles for being easy to read on screen, not at random."
+}
