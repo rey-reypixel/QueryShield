@@ -48,6 +48,8 @@ To check everything without the screen:
 | Edited history | An old score is rewritten on one node | The hash chain breaks at that block, and the other copies agree |
 
 [CLAIMS.md](CLAIMS.md) links each patent claim to its code and tests.
+[what_we_did_&_why.md](what_we_did_&_why.md) explains the decisions, and
+[bug_debug.md](bug_debug.md) lists what broke and how we fixed it.
 
 ## What is real and what is simulated
 
