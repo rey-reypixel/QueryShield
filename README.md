@@ -7,6 +7,8 @@ evacuation alert, and lets you try to break it on the way:
 **A faked reading, one dishonest node or one person acting alone cannot trigger a payout.**
 A gauge that fails in a convincing way is harder, and [the results](#results) say how much harder.
 
+![A real flood: the score reaches 92.6, funds are released, the alert is sent and the spillway opens](docs/screenshots/real-flood.png)
+
 | Stage | What happens |
 |---|---|
 | **110** Acquire and sign | Each reading and image is hashed (SHA-256) and signed (ECDSA P-256) where it is captured, then sent over one TLS 1.3 connection |
@@ -46,6 +48,21 @@ To check everything without the screen:
 | Dishonest node | One of four ledger nodes votes for a forged record | The other three outvote it |
 | Lone rule change | One person tries to lower the payout threshold | The ledger needs three signatures |
 | Edited history | An old score is rewritten on one node | The hash chain breaks at that block, and the other copies agree |
+
+<table>
+<tr>
+<td width="50%"><b>Faked reading: rejected at the gateway</b><br><img src="docs/screenshots/faked-reading.png" alt="A changed reading is rejected because its hash no longer matches"></td>
+<td width="50%"><b>Broken sensor: 63.2 with the satellite, 84.7 without</b><br><img src="docs/screenshots/broken-sensor.png" alt="A failing gauge reports a flood, but the satellite keeps the score below 70"></td>
+</tr>
+<tr>
+<td width="50%"><b>Dishonest node: outvoted 3 to 1</b><br><img src="docs/screenshots/dishonest-node.png" alt="One node casts a forged vote and the other three agree"></td>
+<td width="50%"><b>Lone rule change: refused by every node</b><br><img src="docs/screenshots/lone-rule-change.png" alt="One signature out of three is not enough to change a rule"></td>
+</tr>
+<tr>
+<td width="50%"><b>Edited history: the chain breaks at block 2</b><br><img src="docs/screenshots/edited-history.png" alt="An edited score no longer matches its block hash"></td>
+<td width="50%"><b>Figure 1 view: the patent's diagram, live</b><br><img src="docs/screenshots/figure-1-view.png" alt="The blocks of Figure 1 light up as an evacuation alert is sent"></td>
+</tr>
+</table>
 
 [CLAIMS.md](CLAIMS.md) links each patent claim to its code and tests.
 [what_we_did_&_why.md](what_we_did_&_why.md) explains the decisions, and
@@ -133,5 +150,6 @@ run reported here.
 
 Radar images and flood labels: Bonafilia, D., Tellman, B., Anderson, T., Issenberg, E.,
 "Sen1Floods11: a georeferenced dataset to train and test deep learning flood algorithms
-for Sentinel-1", CVPR Workshops, 2020. The images are not included here because the
-dataset's repository states no licence. The scripts download them from the source.
+for Sentinel-1", CVPR Workshops, 2020. The dataset files are not included here because
+its repository states no licence. The scripts download them from the source. Two of the
+images appear in small in the screenshots above.
