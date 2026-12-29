@@ -16,6 +16,10 @@ A gauge that fails in a convincing way is harder, and [the results](#results) sa
 | **130** Agree and record | Four nodes check the signature, reach agreement with pBFT and add the score to a hash-linked chain |
 | **140** Respond | A smart contract releases funds above 70, and sends alerts and opens the spillway above 85 |
 
+## Video and materials
+
+- **Demo video and supporting files:** https://drive.google.com/drive/folders/1blbGmyvb4umJVq9RqF0UTeluJggF3ODD?usp=drive_link
+
 ## Run it
 
 You need Python 3.10 or newer. The trained models are included.
